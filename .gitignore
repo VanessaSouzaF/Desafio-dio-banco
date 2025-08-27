@@ -1,0 +1,15 @@
+# Compiled class files
+*.class
+
+# VS Code
+.vscode/
+
+# Log files
+*.log
+
+# Lombok jar (se quiser ignorar e só instalar no destino depois)
+lib/
+
+# Sistema
+.DS_Store
+Thumbs.db
