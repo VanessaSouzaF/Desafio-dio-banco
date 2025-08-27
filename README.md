@@ -1,18 +1,20 @@
-## Getting Started
+# 🏦 Projeto Banco com Lombok
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Este é um projeto em **Java** que simula um **sistema bancário simples**, utilizando conceitos de **POO (Programação Orientada a Objetos)**.  
+Foi adicionado **Lombok** para reduzir a verbosidade do código, eliminando a necessidade de criar manualmente getters, setters e construtores.
 
-## Folder Structure
+---
 
-The workspace contains two folders by default, where:
+## 🚀 Funcionalidades
+- Criar **clientes** com nome, e-mail e CPF.
+- Criar **contas bancárias** (corrente e poupança).
+- Realizar **depósitos, saques e transferências**.
+- **Imprimir extrato** da conta.
+- Conta poupança com **rendimento**.
+- **Cartão** vinculado ao cliente para compras.
+- **Empréstimo** com cálculo de juros.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+---
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
 
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
